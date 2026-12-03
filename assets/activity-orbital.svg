@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 119" role="img" aria-labelledby="title desc"><title id="title">Resumo da atividade</title><desc id="desc">Repositórios públicos: 11, Seguidores: 3, Contribuições em 12 meses: 583</desc><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 119" role="img" aria-labelledby="title desc"><title id="title">Resumo da atividade</title><desc id="desc">Repositórios públicos: 11, Seguidores: 3, Contribuições em 12 meses: 592</desc><style>
 :root{color:#5c4283}
 .label{fill:currentColor;font:500 14px system-ui,sans-serif}
 .key{fill:currentColor;font:600 14px system-ui,sans-serif}
@@ -15,4 +15,4 @@
   .l1{fill:#5c4686}.l2{fill:#8258b8}.l3{fill:#ad7aea}.l4{fill:#d8b7ff}
 }
 @media(prefers-reduced-motion:reduce){.orbit{animation:none;transform:rotate(-8deg)}}
-</style><path class="line" d="M30 15H930M30 104H930M334 28v59M642 28v59" fill="none"/><text x="47" y="52" class="label">Repositórios públicos</text><text class="value" x="47" y="88">11</text><text x="355" y="52" class="label">Seguidores</text><text class="value" x="355" y="88">3</text><text x="663" y="52" class="label">Contribuições em 12 meses</text><text class="value" x="663" y="88">583</text></svg>
+</style><path class="line" d="M30 15H930M30 104H930M334 28v59M642 28v59" fill="none"/><text x="47" y="52" class="label">Repositórios públicos</text><text class="value" x="47" y="88">11</text><text x="355" y="52" class="label">Seguidores</text><text class="value" x="355" y="88">3</text><text x="663" y="52" class="label">Contribuições em 12 meses</text><text class="value" x="663" y="88">592</text></svg>
